@@ -1,0 +1,11 @@
+.venv
+/.venv
+
+.idea
+.git
+
+/logs
+
+ruff.toml
+test.ipynb
+.env
